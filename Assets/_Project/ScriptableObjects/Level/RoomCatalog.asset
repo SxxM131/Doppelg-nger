@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7b8c9d0e1f243658697a8b9c0d1e2f3, type: 3}
+  m_Name: RoomCatalog
+  m_EditorClassIdentifier: 
+  rooms:
+  - roomName: 1번 방
+    floorColor: {r: 0.45, g: 0.48, b: 0.52, a: 1}
+    wallColor: {r: 0.25, g: 0.28, b: 0.32, a: 1}
+    lightColor: {r: 0.75, g: 0.82, b: 0.9, a: 1}
+    lightIntensity: 1.1
+    fogColor: {r: 0.04, g: 0.05, b: 0.07, a: 1}
+    fogDensity: 0.02
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 1
+    staffSpeed: 2.4
+    aiPhase: 0
+    preferExitFromC: 0
+  - roomName: 2번 방
+    floorColor: {r: 0.28, g: 0.4, b: 0.32, a: 1}
+    wallColor: {r: 0.12, g: 0.22, b: 0.16, a: 1}
+    lightColor: {r: 0.65, g: 0.85, b: 0.7, a: 1}
+    lightIntensity: 0.9
+    fogColor: {r: 0.03, g: 0.08, b: 0.05, a: 1}
+    fogDensity: 0.03
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 1
+    staffSpeed: 3.2
+    aiPhase: 1
+    preferExitFromC: 0
+  - roomName: 3번 방
+    floorColor: {r: 0.42, g: 0.38, b: 0.22, a: 1}
+    wallColor: {r: 0.24, g: 0.2, b: 0.1, a: 1}
+    lightColor: {r: 0.95, g: 0.85, b: 0.55, a: 1}
+    lightIntensity: 0.85
+    fogColor: {r: 0.08, g: 0.06, b: 0.02, a: 1}
+    fogDensity: 0.035
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 1
+    staffSpeed: 3.2
+    aiPhase: 1
+    preferExitFromC: 0
+  - roomName: 4번 방
+    floorColor: {r: 0.32, g: 0.28, b: 0.42, a: 1}
+    wallColor: {r: 0.16, g: 0.12, b: 0.24, a: 1}
+    lightColor: {r: 0.7, g: 0.65, b: 0.95, a: 1}
+    lightIntensity: 0.8
+    fogColor: {r: 0.05, g: 0.03, b: 0.08, a: 1}
+    fogDensity: 0.04
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 1
+    staffSpeed: 3.2
+    aiPhase: 1
+    preferExitFromC: 0
+  - roomName: 5번 방
+    floorColor: {r: 0.42, g: 0.22, b: 0.22, a: 1}
+    wallColor: {r: 0.24, g: 0.08, b: 0.08, a: 1}
+    lightColor: {r: 1.0, g: 0.55, b: 0.5, a: 1}
+    lightIntensity: 0.75
+    fogColor: {r: 0.08, g: 0.02, b: 0.02, a: 1}
+    fogDensity: 0.04
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 2
+    staffSpeed: 3.2
+    aiPhase: 2
+    preferExitFromC: 0
+  - roomName: 6번 방
+    floorColor: {r: 0.4, g: 0.3, b: 0.18, a: 1}
+    wallColor: {r: 0.22, g: 0.12, b: 0.06, a: 1}
+    lightColor: {r: 1.0, g: 0.7, b: 0.4, a: 1}
+    lightIntensity: 0.7
+    fogColor: {r: 0.07, g: 0.04, b: 0.01, a: 1}
+    fogDensity: 0.045
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 2
+    staffSpeed: 3.2
+    aiPhase: 2
+    preferExitFromC: 0
+  - roomName: 7번 방
+    floorColor: {r: 0.18, g: 0.34, b: 0.38, a: 1}
+    wallColor: {r: 0.06, g: 0.16, b: 0.2, a: 1}
+    lightColor: {r: 0.5, g: 0.85, b: 0.9, a: 1}
+    lightIntensity: 0.65
+    fogColor: {r: 0.01, g: 0.05, b: 0.06, a: 1}
+    fogDensity: 0.05
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 2
+    staffSpeed: 3.2
+    aiPhase: 2
+    preferExitFromC: 0
+  - roomName: 8번 방
+    floorColor: {r: 0.16, g: 0.18, b: 0.28, a: 1}
+    wallColor: {r: 0.06, g: 0.07, b: 0.14, a: 1}
+    lightColor: {r: 0.45, g: 0.5, b: 0.8, a: 1}
+    lightIntensity: 0.55
+    fogColor: {r: 0.01, g: 0.01, b: 0.04, a: 1}
+    fogDensity: 0.055
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 2
+    staffSpeed: 4.0
+    aiPhase: 3
+    preferExitFromC: 0
+  - roomName: 9번 방
+    floorColor: {r: 0.28, g: 0.22, b: 0.18, a: 1}
+    wallColor: {r: 0.14, g: 0.08, b: 0.06, a: 1}
+    lightColor: {r: 0.8, g: 0.6, b: 0.5, a: 1}
+    lightIntensity: 0.5
+    fogColor: {r: 0.04, g: 0.02, b: 0.01, a: 1}
+    fogDensity: 0.06
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 2
+    staffSpeed: 4.0
+    aiPhase: 3
+    preferExitFromC: 0
+  - roomName: 10번 방
+    floorColor: {r: 0.18, g: 0.16, b: 0.16, a: 1}
+    wallColor: {r: 0.08, g: 0.05, b: 0.05, a: 1}
+    lightColor: {r: 0.9, g: 0.75, b: 0.6, a: 1}
+    lightIntensity: 0.45
+    fogColor: {r: 0.05, g: 0.02, b: 0.02, a: 1}
+    fogDensity: 0.065
+    fecesNodes:
+    - 5
+    - 6
+    - 7
+    staffCount: 2
+    staffSpeed: 4.0
+    aiPhase: 3
+    preferExitFromC: 1

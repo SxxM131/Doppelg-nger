@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d5e6f708192a3b4c5d6e7f8091a2b3, type: 3}
+  m_Name: FailureSettings
+  m_EditorClassIdentifier: 
+  aiHitEndingCount: 3
+  roundFailureEndingCount: 3
+  priority:
+  - 0
+  - 1
+  failuresBeforeEscape: 1
+  replacementSentence: AI가 당신의 자리를 차지했다
+  subjectSentence: 당신과 강아지는 실험 대상이 되었다
+  escapeSentence: 강아지와 함께 시설을 벗어났다

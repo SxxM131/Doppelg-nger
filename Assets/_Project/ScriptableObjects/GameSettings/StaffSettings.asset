@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8c1e4b27d9f4a6e8b0c1d2e3f4a5b6c, type: 3}
+  m_Name: StaffSettings
+  m_EditorClassIdentifier: 
+  viewDistance: 10
+  viewAngleDegrees: 90
+  hearingDistance: 8
+  investigateDistance: 2
+  investigateSeconds: 2
+  hearSeconds: 4
+  chaseLostSeconds: 4
+  lookSeconds: 2
+  speedRoom1: 2.4
+  speedUntilRoom7: 3.2
+  speedFromRoom8: 4
+  staffCountUntilRoom4: 1
+  staffCountFromRoom5: 2
+  alarmPenaltySeconds: 5
+  investigationRisk: 1
+  eyeHeight: 1.6
+  sightTargetHeight: 1
+  waypointArriveDistance: 0.4
+  contactDistance: 0.8
